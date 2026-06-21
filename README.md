@@ -6,7 +6,7 @@ IronHub je studentski projekt za kolegij Programiranje web aplikacija. Fitness m
 
 1. Kopirajte IronHub mapu u htdocs.
 2. Pokrenite Apache i MySQL u XAMPP-u.
-3. U phpMyAdminu importajte datoteku baza.sql.
+3. U phpMyAdminu importajte datoteku ironhub.sql.
 4. Otvorite http://localhost/IronHub.
 5. Testna administratorska prijava:
 
